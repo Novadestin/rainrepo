@@ -1,7 +1,7 @@
 <h1 align="center" dir="auto">RainRepo</h1>
 
 <p align="center">
-Welcome to RainRepo, a rainmeter information repository and archive.
+Welcome to RainRepo, a Rainmeter information repository and archive.
 </p> 
 
 (This repo is still a work in progress, so please browse through [the wiki](https://github.com/Novadestin/rainrepo/wiki/%23-RainRepo-wiki:-Main-Index.) while we get things sorted. Also, if you think of anything you'd like to see here, please let us know!) 
@@ -11,9 +11,9 @@ Welcome to RainRepo, a rainmeter information repository and archive.
 
 ### Features
 - General Information
-- Beginngers Guide
+- Beginners Guide
 - [Terminology](https://github.com/Novadestin/rainrepo/wiki/%23-RainRepo-wiki:-Terminology.)
-- [Fregeutnly Asked Questions](https://github.com/Novadestin/rainrepo/wiki/%23-RainRepo-Wiki:-FAQ)
+- [Frequently Asked Questions](https://github.com/Novadestin/rainrepo/wiki/%23-RainRepo-Wiki:-FAQ)
 - [Useful Tools and Resources](https://github.com/Novadestin/rainrepo/wiki/%23-RainRepo-wiki:-Main-Index.)
 - and more to come!
 
